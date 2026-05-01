@@ -1,0 +1,22 @@
+[project]
+name = "agent-local"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.0.0",
+    "deepagents>=0.4.7",
+    "huggingface-hub>=1.4.1",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.14",
+    "langsmith>=0.7.3",
+    "mlx>=0.30.6",
+    "mlx-audio>=0.2.7",
+    "mlx-lm>=0.31.2",
+    "psycopg2-binary>=2.9.11",
+    "playwright>=1.54.0",
+    "pymupdf>=1.25.0",
+    "textual>=8.1.1",
+    "transformers>=5.1.0",
+]

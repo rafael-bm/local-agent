@@ -1,0 +1,8 @@
+Use the browser tools with `headless false` so the Chromium window stays visible while you work.
+
+Open https://duckduckgo.com with `headless false`.
+Search for "vintage cars".
+Wait for the results page to load.
+Click the Images tab.
+Click the first image result.
+Tell me what opened after the click.

@@ -1,0 +1,19 @@
+# Runtime artifacts
+__pycache__/
+.venv/
+*.pyc
+out/
+
+# ChromaDB persisted data
+chroma_data/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Audio output
+generated.wav
+artifacts/
